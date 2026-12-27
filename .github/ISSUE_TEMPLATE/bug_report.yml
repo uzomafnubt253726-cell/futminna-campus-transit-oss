@@ -1,0 +1,49 @@
+name: Bug Report
+description: Report a defect in the shuttle tracking API, mobile client, or deployment scripts.
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve `futminna-campus-transit-oss`. Please avoid attaching sensitive student or server credentials.
+  - type: dropdown
+    id: component
+    attributes:
+      label: Affected Component
+      options:
+        - Backend API
+        - Mobile Client (Android/iOS)
+        - Driver GPS Tracker
+        - DevOps / Docker / Deployment
+        - Documentation
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Summary of the Bug
+      placeholder: Describe clearly what went wrong.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Open the app on campus route X
+        2. Tap '...'
+        3. Observe error
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs. Actual Behavior
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment Details
+      placeholder: "Device/OS, app version, network (e.g., campus Wi-Fi, MTN/Airtel 4G, offline)."
