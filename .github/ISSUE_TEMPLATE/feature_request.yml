@@ -1,0 +1,28 @@
+name: Feature Request
+description: Propose a new capability, route workflow, or integration for campus transit.
+title: "[Feature]: "
+labels: ["enhancement", "triage"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem Statement
+      placeholder: What student, driver, or campus transport office problem does this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed Solution
+      placeholder: Describe the desired API contract, UI flow, or behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: constraints
+    attributes:
+      label: Nigerian Campus Constraints (Optional)
+      placeholder: Low bandwidth, SMS/USSD fallback, intermittent power, multi-campus gates.
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives Considered
